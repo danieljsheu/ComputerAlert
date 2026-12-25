@@ -185,7 +185,7 @@ class Engine:
         if self.overlay_up:
             if self._tick_overlay(s, gap):
                 self._reset(s.now)
-                return [Action.CHIME]
+                return actions
         if not self.overlay_up:
             self._tick_waiting(s, left_game, actions)
         self._check_firm_reminder(s, actions)
@@ -231,8 +231,7 @@ class Engine:
             self.break_seconds = (
                 self.timings.long_break_length if long else self.timings.break_length
             )
-            if self.on_ipad:
-                actions.append(Action.CHIME)
+            actions.append(Action.CHIME)
 
     def _check_firm_reminder(self, s: Snapshot, actions: list[Action]) -> None:
         if self.stretch < self.timings.firm_reminder * (self._firm_count + 1):

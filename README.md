@@ -7,9 +7,10 @@ gently darkens the screen.
 - The tray icon goes from green to orange as a break gets closer. Nothing pops
   up and nothing makes a sound.
 - Once a break is due, it waits until you pause or leave your game. Then every
-  monitor fades to black, with a sleeping panda and a countdown.
+  monitor fades to black with a soft jingle, a sleeping panda and a countdown.
 - The countdown only runs while you leave the mouse and keyboard alone. The
-  panda's Zs stop when it's paused, and a soft jingle tells you when it's over.
+  panda's Zs stop when it's paused. The screen comes back when it's over, without
+  a sound.
 - Not a good time? Choose "Finish this match", "Finish this problem", "15 more
   minutes" or "Skip this break", and the app tells you when it will be back. Escape
   always closes the dark screen and gives you 15 more minutes.

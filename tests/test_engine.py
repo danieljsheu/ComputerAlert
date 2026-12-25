@@ -182,12 +182,19 @@ def test_max_wait_starts_over_when_studying_ends(pc):
 # --- The break -------------------------------------------------------------
 
 
-def test_full_break_chimes_and_resets(pc):
-    reach_countdown(pc)
-    pc.rest(2 * MIN - 5)
+def test_chimes_as_the_screen_starts_to_darken(pc):
+    pc.work(41 * MIN)
+    pc.rest(19)
     assert pc.actions == []
-    pc.rest(6)
-    assert pc.actions == [Action.CHIME]
+    assert pc.tick(active=False) == [Action.CHIME]
+    assert pc.phase is Phase.FADING
+
+
+def test_full_break_ends_silently_and_resets(pc):
+    reach_countdown(pc)
+    pc.actions.clear()
+    pc.rest(2 * MIN + 1)
+    assert pc.actions == []
     assert pc.phase is Phase.WORKING
     assert pc.engine.stretch < 5
 
@@ -211,6 +218,7 @@ def test_two_hours_earns_a_long_break_that_runs_in_full(pc):
     pc.rest(9 * MIN)
     assert pc.phase is Phase.BREAK
     pc.rest(MIN)
+    assert pc.phase is Phase.WORKING
     assert pc.actions == [Action.CHIME]
 
 
@@ -421,7 +429,7 @@ def test_ipad_countdown_waits_for_start_which_turns_the_toggle_off(pc):
     pc.engine.start_break()
     assert not pc.engine.on_ipad
     pc.rest(2 * MIN + 2)
-    assert pc.actions == [Action.CHIME, Action.CHIME]
+    assert pc.actions == [Action.CHIME]
     assert pc.phase is Phase.WORKING
 
 
@@ -458,7 +466,7 @@ def test_firm_reminder_survives_a_fade_cut_short_by_a_game(pc):
     pc.work(2 * HOUR - 21)
     pc.rest(22)
     assert pc.phase is Phase.FADING
-    assert pc.actions == []
+    pc.actions.clear()
     pc.play()
     pc.work(1)
     assert pc.actions == [Action.CHIME]
@@ -468,6 +476,7 @@ def test_dismissing_a_firm_fade_does_not_nag_straight_away(pc):
     pc.mode = Mode.STUDYING
     pc.work(2 * HOUR - 21)
     pc.rest(22)
+    pc.actions.clear()
     pc.engine.snooze()
     pc.work(10)
     assert pc.actions == []
