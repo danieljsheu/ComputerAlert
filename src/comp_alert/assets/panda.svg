@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 28 560 284">
+  <g id="panda" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail, back and belly -->
+    <circle cx="66" cy="176" r="21" fill="#45424f"/>
+    <path d="M58 300 C30 196 84 104 188 100 C286 97 340 170 336 300 Z" fill="#e0dadb" stroke="#45424f" stroke-width="10"/>
+    <!-- shoulder -->
+    <path d="M214 98 C300 92 372 170 366 302 L236 302 C262 232 256 154 214 98 Z" fill="#45424f"/>
+    <!-- back leg, with a round foot sticking out -->
+    <path d="M50 262 C52 208 92 186 130 194 C176 204 194 246 184 282 C180 298 170 306 150 306 L62 306 C22 306 14 262 50 262 Z" fill="#45424f"/>
+    <path d="M58 279 C50 277 43 281 41 287" fill="none" stroke="#6a6677" stroke-width="4"/>
+    <!-- head, tipped over onto its cheek -->
+    <g id="head" transform="rotate(11 390 210)">
+      <circle cx="312" cy="128" r="28" fill="#45424f"/>
+      <circle cx="456" cy="118" r="28" fill="#45424f"/>
+      <path d="M266 220 C262 152 316 108 388 108 C460 108 512 150 510 214 C508 268 470 292 392 294 C312 296 270 276 266 220 Z" fill="#e0dadb"/>
+      <path d="M268 238 C284 224 330 228 336 254 C340 274 328 286 316 285 C294 279 275 262 268 238 Z" fill="#dc9ca6"/>
+      <path d="M508 232 C492 218 450 222 444 247 C441 268 452 284 466 284 C490 276 506 258 508 232 Z" fill="#dc9ca6"/>
+      <path d="M266 220 C262 152 316 108 388 108 C460 108 512 150 510 214 C508 268 470 292 392 294 C312 296 270 276 266 220 Z" fill="none" stroke="#45424f" stroke-width="10"/>
+      <ellipse cx="344" cy="222" rx="25" ry="32" fill="#45424f" transform="rotate(36 344 222)"/>
+      <ellipse cx="432" cy="218" rx="25" ry="32" fill="#45424f" transform="rotate(-36 432 218)"/>
+      <path d="M331 224 q12 10 25 0" fill="none" stroke="#e0dadb" stroke-width="4.5"/>
+      <path d="M420 220 q12 10 25 0" fill="none" stroke="#e0dadb" stroke-width="4.5"/>
+      <ellipse cx="388" cy="239" rx="7.5" ry="5" fill="#45424f"/>
+      <path d="M379 251 q5 5 9 0 q5 5 9 0" fill="none" stroke="#45424f" stroke-width="3.5"/>
+    </g>
+    <!-- arm flopped in front, chubby paw at the end -->
+    <path d="M246 306 C236 268 280 262 314 276 C340 286 362 282 384 278 C410 274 428 284 426 295 C424 306 408 308 392 308 L262 308 C252 308 248 308 246 306 Z" fill="#45424f"/>
+    <path d="M408 287 q7 4 6 10 M396 286 q6 4 5 10" fill="none" stroke="#6a6677" stroke-width="3.5"/>
+  </g>
+  <path id="z1" d="M500 96 l17 -4 l-10 24 l18 -4" fill="none" stroke="#7fb6da" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="z2" d="M506 44 l25 -4 l-17 33 l26 -4" fill="none" stroke="#7fb6da" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

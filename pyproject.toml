@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comp-alert"
+version = "0.1.0"
+description = "A polite eye-rest reminder for Windows that waits for a good stopping point"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["PySide6-Essentials>=6.8"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.gui-scripts]
+comp-alert = "comp_alert.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+comp_alert = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
