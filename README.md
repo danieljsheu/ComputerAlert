@@ -1,6 +1,8 @@
 # comp-alert
 
-A Windows tray app that gets you to rest your eyes without interrupting you
+Eyes hurt from staring at a screen all day?
+
+Comp-Alert is a Windows tray app that gets you to rest your eyes without interrupting you
 mid-task. Instead of a strict timer, it waits for a good stopping point, then
 gently darkens the screen.
 
@@ -14,6 +16,8 @@ gently darkens the screen.
 - Not a good time? Choose "Finish this match", "Finish this problem", "15 more
   minutes" or "Skip this break", and the app tells you when it will be back. Escape
   always closes the dark screen and gives you 15 more minutes.
+
+This is still a work in progress. Testing is ongoing, and advice is always welcome to make it better!
 
 ## Install
 
